@@ -23,42 +23,17 @@
 }
 
 :root {
-  --background: 0 0% 100%;
-  --foreground: 240 10% 3.9%;
+  --primary-hue: 260;
+  --secondary-hue: 210;
+  --accent-hue: 150;
 
-  --card: 0 0% 100%;
-  --card-foreground: 240 10% 3.9%;
-
-  --popover: 0 0% 100%;
-  --popover-foreground: 240 10% 3.9%;
-
-  --primary: 240 5.9% 10%;
-  --primary-foreground: 0 0% 98%;
-
-  --secondary: 240 4.8% 95.9%;
-  --secondary-foreground: 240 5.9% 10%;
-
-  --muted: 240 4.8% 95.9%;
-  --muted-foreground: 240 3.8% 46.1%;
-
-  --accent: 260 100% 50%;
-  --accent-foreground: 240 5.9% 10%;
-
-  --destructive: 0 84.2% 60.2%;
-  --destructive-foreground: 0 0% 98%;
-
-  --border: 240 5.9% 90%;
-  --input: 240 5.9% 90%;
-  --ring: 260 100% 50%;
-
-  --radius: 1rem;
-  --background-gradient: linear-gradient(-45deg, #f0e6fa, #e6d6fc, #ddc6fa, #d4b6fc, #cc9ffb, #c38ef9, #bb7df7, #b26cf5, #a359ee, #9246e7, #8133e0, #7020d9, #ffadad, #ffd6a5, #fdffb6, #caffbf, #9bf6ff, #a0c4ff, #bdb2ff, #ffc6ff);
-  --text-gradient: linear-gradient(-45deg, #5c11c5, #440c9a, #2c076f, #140244, #3d0000, #3d2300, #3d3d00, #233d00, #003d3d, #00233d, #23003d, #3d003d);
+  --background-gradient: linear-gradient(-45deg, hsl(var(--primary-hue), 100%, 95%), hsl(var(--secondary-hue), 100%, 95%), hsl(var(--accent-hue), 100%, 95%));
+  --text-gradient: linear-gradient(-45deg, hsl(var(--primary-hue), 100%, 20%), hsl(var(--secondary-hue), 100%, 20%), hsl(var(--accent-hue), 100%, 20%));
 }
 
 .dark {
-  --background-gradient: linear-gradient(-45deg, #110525, #1f0742, #2d0a5f, #3b0c7c, #4a0f99, #5812b6, #6614d3, #7517f0, #5c11c5, #440c9a, #2c076f, #140244, #3d0000, #3d2300, #3d3d00, #233d00, #003d3d, #00233d, #23003d, #3d003d);
-  --text-gradient: linear-gradient(-45deg, #f0e6fa, #e6d6fc, #ddc6fa, #d4b6fc, #cc9ffb, #c38ef9, #bb7df7, #b26cf5, #a359ee, #9246e7, #8133e0, #7020d9, #ffadad, #ffd6a5, #fdffb6, #caffbf, #9bf6ff, #a0c4ff, #bdb2ff, #ffc6ff);
+  --background-gradient: linear-gradient(-45deg, hsl(var(--primary-hue), 100%, 10%), hsl(var(--secondary-hue), 100%, 10%), hsl(var(--accent-hue), 100%, 10%));
+  --text-gradient: linear-gradient(-45deg, hsl(var(--primary-hue), 100%, 90%), hsl(var(--secondary-hue), 100%, 90%), hsl(var(--accent-hue), 100%, 90%));
 }
 
 body {

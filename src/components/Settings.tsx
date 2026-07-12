@@ -49,14 +49,18 @@ export function Settings() {
         <DropdownMenuSeparator />
         <DropdownMenuLabel>Animation Speed</DropdownMenuLabel>
         <div className="p-2">
-          <Slider
-            defaultValue={[animationSpeed]}
-            max={50}
-            min={1}
-            step={1}
-            onValueChange={(value) => setAnimationSpeed(value[0])}
-            className="slider-track"
-          />
+          <div className="flex items-center gap-2">
+            <span className="text-sm text-muted-foreground">Slow</span>
+            <Slider
+              defaultValue={[animationSpeed]}
+              max={50}
+              min={1}
+              step={1}
+              onValueChange={(value) => setAnimationSpeed(value[0])}
+              className="slider-track"
+            />
+            <span className="text-sm text-muted-foreground">Fast</span>
+          </div>
         </div>
       </DropdownMenuContent>
     </DropdownMenu>
