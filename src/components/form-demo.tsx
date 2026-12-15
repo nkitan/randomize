@@ -237,6 +237,7 @@ export function FormDemo() {
                                                             checked={field.value?.includes(item.id) ?? false}
                                                             onCheckedChange={(checked) => {
                                                                 const current = field.value ?? [];
+
                                                                 return checked
                                                                     ? field.onChange([...current, item.id])
                                                                     : field.onChange(
