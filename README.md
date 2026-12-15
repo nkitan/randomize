@@ -3,7 +3,6 @@
 A simple and fun web application to pick random items from a list.
 
 ![Randomizer Screenshot](public/images/screenshot1.png)
-*Note: The screenshot above is a placeholder and should be updated to reflect the current state of the application.*
 
 ## 🚀 What's Included
 
@@ -26,10 +25,9 @@ A simple and fun web application to pick random items from a list.
 
 1. **Clone the Repository**:
     ```bash
-    git clone https://github.com/siddharthamaity/nextjs-16-starter-shadcn.git
-    cd nextjs-16-starter-shadcn
+    git clone https://github.com/nkitan/randomize.git
+    cd randomize
     ```
-    *Note: The clone URL above points to the original template repository. You may want to update this to your own repository URL.*
 
 2. **Install Dependencies**:
     ```bash
@@ -74,6 +72,31 @@ docker build . -t randomize
 docker build . -t randomize -f Dockerfile.bun
 
 docker run -p 3000:3000 randomize
+```
+
+### Project Structure
+
+```text
+randomize/
+├── src/
+│   ├── app/            # Next.js App Router pages (page.tsx is the randomizer, layout.tsx root layout)
+│   ├── components/     # shadcn/ui components and demos
+│   ├── hooks/          # Custom React hooks
+│   └── lib/            # Utilities (cn, etc.)
+├── public/images/      # Screenshots
+├── Dockerfile          # Node production image
+├── Dockerfile.bun      # Bun production image
+└── package.json        # Scripts: dev / build / start / lint / type-check
+```
+
+### Development
+
+```bash
+npm run dev          # development server (Turbopack)
+npm run type-check   # tsc --noEmit
+npm run lint         # eslint over src/
+npm run build        # production build
+npm start            # serve the production build
 ```
 
 ### License

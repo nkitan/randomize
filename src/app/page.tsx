@@ -26,10 +26,12 @@ export default function Page() {
     const itemList = items.split("\n").filter((item) => item.trim() !== "");
     if (itemList.length === 0) {
       setError("Please enter at least one item.");
+
       return;
     }
     if (numToPick > itemList.length) {
       setError("You can't pick more items than you have in the list.");
+
       return;
     }
 
