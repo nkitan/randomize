@@ -34,9 +34,19 @@ export default function Page() {
 
       return;
     }
+    if (numToPick < 1) {
+      setError("Pick at least one item.");
+
+      return;
+    }
 
     setError("");
-    const shuffled = itemList.sort(() => 0.5 - Math.random());
+    // Fisher-Yates: unbiased shuffle (sorting with a random comparator is biased).
+    const shuffled = [...itemList];
+    for (let i = shuffled.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [shuffled[i], shuffled[j]] = [shuffled[j], shuffled[i]];
+    }
     setSelectedItems(shuffled.slice(0, numToPick));
     setShowConfetti(true);
   };

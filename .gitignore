@@ -3,6 +3,7 @@ package-lock.json
 bun.lock
 .next/
 next-env.d.ts
+*.tsbuildinfo
 
 # Secrets / local credentials (never commit)
 .env
