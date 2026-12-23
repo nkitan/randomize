@@ -1,8 +1,16 @@
 # Randomizer
 
-A simple and fun web application to pick random items from a list.
+A simple, private web application to pick random items from a list. Paste your items, choose how many to pick, and get an unbiased selection without anything leaving your browser.
 
 ![Randomizer Screenshot](public/images/screenshot1.png)
+
+## Features
+
+- Paste a list (one item per line) and pick any number of items from it.
+- Unbiased Fisher-Yates shuffle with validation for empty lists, decimals, non-numbers, and out-of-range picks.
+- Copy selected items to the clipboard and stop celebration confetti at any time.
+- Responsive layout with accessible labels, live region announcements, error alerts, and reduced-motion support.
+- System, light, and dark themes plus adjustable background animation speed.
 
 ## 🚀 What's Included
 
@@ -80,9 +88,10 @@ docker run -p 3000:3000 randomize
 randomize/
 ├── src/
 │   ├── app/            # Next.js App Router pages (page.tsx is the randomizer, layout.tsx root layout)
-│   ├── components/     # shadcn/ui components and demos
+│   ├── components/     # shadcn/ui components, settings, and registry demos
 │   ├── hooks/          # Custom React hooks
-│   └── lib/            # Utilities (cn, etc.)
+│   └── lib/            # Utilities (cn, randomizer logic, etc.)
+├── tests/              # Node test runner unit tests
 ├── public/images/      # Screenshots
 ├── Dockerfile          # Node production image
 ├── Dockerfile.bun      # Bun production image
@@ -95,6 +104,7 @@ randomize/
 npm run dev          # development server (Turbopack)
 npm run type-check   # tsc --noEmit
 npm run lint         # eslint over src/
+npm test             # unit tests for the randomizer logic (Node 22.18+/24+)
 npm run build        # production build
 npm start            # serve the production build
 ```
