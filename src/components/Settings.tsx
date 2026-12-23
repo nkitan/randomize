@@ -29,7 +29,7 @@ export function Settings() {
         <Button variant="outline" size="icon">
           <Sun className="h-[1.2rem] w-[1.2rem] rotate-0 scale-100 transition-all dark:-rotate-90 dark:scale-0" />
           <Moon className="absolute h-[1.2rem] w-[1.2rem] rotate-90 scale-0 transition-all dark:rotate-0 dark:scale-100" />
-          <span className="sr-only">Toggle theme</span>
+          <span className="sr-only">Open appearance and animation settings</span>
         </Button>
       </DropdownMenuTrigger>
       <DropdownMenuContent align="end" className="glass-card">
@@ -56,8 +56,9 @@ export function Settings() {
               max={50}
               min={1}
               step={1}
-              onValueChange={(value) => setAnimationSpeed(value[0])}
+              onValueChange={(value) => setAnimationSpeed(value[0] ?? animationSpeed)}
               className="slider-track"
+              aria-label="Background animation speed"
             />
             <span className="text-sm text-muted-foreground">Fast</span>
           </div>

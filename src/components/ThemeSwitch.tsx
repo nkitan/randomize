@@ -45,13 +45,12 @@ const ThemeSwitch: React.FC = () => {
                 {SWITCH_DATA.map((data) => (
                     <button
                         key={data.value}
+                        type="button"
+                        aria-pressed={mounted ? theme === data.value : undefined}
                         className={`flex items-center gap-2 px-4 py-2 text-black dark:text-white ${
                             theme === data.value && mounted ? 'bg-neutral-200 dark:bg-neutral-700' : 'bg-transparent'
                         } dark:hover:bg-neutral-800`}
-                        onClick={() => {
-                            console.log('Theme:', data.value);
-                            setTheme(data.value);
-                        }}>
+                        onClick={() => setTheme(data.value)}>
                         {data.iconSvg}
                         <h3 className='hidden sm:block'>{data.name}</h3>
                     </button>

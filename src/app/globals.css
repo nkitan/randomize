@@ -114,3 +114,19 @@ body {
 .radix-slider-track {
   background-color: var(--primary) !important;
 }
+
+@media (prefers-reduced-motion: reduce) {
+  body,
+  .text-gradient {
+    animation: none;
+  }
+
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+  }
+}
